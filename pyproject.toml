@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vaultexec"
+version = "0.2.1"
+description = "Resolve secret:// references in env vars and args at spawn time, then exec the real command"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jon", email = "jon@fshr.net" }]
+requires-python = ">=3.9"
+keywords = ["secrets", "keychain", "keyring", "mcp", "exec", "libsecret", "age", "systemd-creds"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/jonfishr/vaultexec"
+Issues = "https://github.com/jonfishr/vaultexec/issues"
+
+[project.scripts]
+vaultexec = "vaultexec:main"
+
+[tool.setuptools]
+py-modules = ["vaultexec"]
